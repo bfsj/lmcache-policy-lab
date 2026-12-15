@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+runs/
+*.pyc
+*.whl
+data/
+.private/
+*.env
+.env*

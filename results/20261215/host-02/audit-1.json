@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1-prime-1",
+    "attribution_verified": true,
+    "outputs_equal": true,
+    "ttft_ms": {
+      "default": 126.73344498034567,
+      "recompute": 129.38614701852202,
+      "residual": 122.03361897263676
+    }
+  },
+  {
+    "id": "1-repeat-1",
+    "attribution_verified": true,
+    "outputs_equal": true,
+    "ttft_ms": {
+      "default": 117.50248889438808,
+      "recompute": 119.0852940781042,
+      "residual": 124.55285398755223
+    }
+  },
+  {
+    "id": "1-prime-2",
+    "attribution_verified": true,
+    "outputs_equal": true,
+    "ttft_ms": {
+      "default": 145.82649187650532,
+      "recompute": 162.3272568685934,
+      "residual": 148.844255018048
+    }
+  },
+  {
+    "id": "1-repeat-2",
+    "attribution_verified": true,
+    "outputs_equal": true,
+    "ttft_ms": {
+      "default": 132.82912212889642,
+      "recompute": 150.2052400028333,
+      "residual": 138.5951570700854
+    }
+  },
+  {
+    "id": "1-prime-4",
+    "attribution_verified": true,
+    "outputs_equal": true,
+    "ttft_ms": {
+      "default": 185.11512503027916,
+      "recompute": 182.1393130812794,
+      "residual": 189.42624109331518
+    }
+  },
+  {
+    "id": "1-repeat-4",
+    "attribution_verified": true,
+    "outputs_equal": true,
+    "ttft_ms": {
+      "default": 135.46769402455539,
+      "recompute": 192.041578120552,
+      "residual": 139.4372850190848
+    }
+  }
+]

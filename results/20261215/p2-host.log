@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/srv/kv-lab/lmcache-policy-lab/gpu_pairs.py", line 125, in <module>
+    main()
+  File "/srv/kv-lab/lmcache-policy-lab/gpu_pairs.py", line 121, in main
+    audit(args.out,trial,args.local)
+  File "/srv/kv-lab/lmcache-policy-lab/gpu_pairs.py", line 100, in audit
+    raise ValueError("Observed token sources differ from expected sources. Inspect raw records.")
+ValueError: Observed token sources differ from expected sources. Inspect raw records.

@@ -1,0 +1,4 @@
+W1215 14:56:20.353000 1694503 torch/utils/cpp_extension.py:178] No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+[32;20m[2026-12-15 14:56:22,173] LMCache INFO:[0m torch_dev=StubCPUDevice(device_type=cpu), torch_device_type=cpu [3m(_device_detect.py:311:lmcache.v1.platform._device_detect)[0m
+[32;20m[2026-12-15 14:56:22,266] LMCache INFO:[0m LMCache KV load policy: plugin:RecentPrefixPolicy [3m(kv_load_policy.py:144:lmcache.v1.multiprocess.kv_load_policy)[0m
+LMCacheMPConnector request hints preserved, policy decisions: [False, True, False, True]

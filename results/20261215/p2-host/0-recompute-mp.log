@@ -1,0 +1,222 @@
+["/srv/kv-lab/venv/bin/lmcache", "server", "--host", "127.0.0.1", "--port", "39705", "--http-host", "127.0.0.1", "--http-port", "35831", "--chunk-size", "512", "--l1-size-gb", "4", "--eviction-policy", "LRU"]
+Module roots /srv/kv-lab/lmcache-policy-lab:/srv/kv-lab/build/overlay
+[32;20m[2026-12-15 16:49:11,887] LMCache INFO:[0m torch_dev=<module 'torch.cuda' from '/srv/kv-lab/venv/lib/python3.11/site-packages/torch/cuda/__init__.py'>, torch_device_type=cuda [3m(_device_detect.py:311:lmcache.v1.platform._device_detect)[0m
+[32;20m[2026-12-15 16:49:11,887] LMCache INFO:[0m Auto-selected backend [cuda] for accelerator 'cuda' from candidate backends [cuda, rocm]. [3m(__init__.py:160:lmcache.v1.platform)[0m
+
+ _     __  __    ____           _          
+| |   |  \/  |  / ___|__ _  ___| |__   ___      LMCache v0.5.9 (g1f3b3a47)
+| |   | |\/| | | |   / _` |/ __| '_ \ / _ \     Website:  https://lmcache.ai/
+| |___| |  | | | |__| (_| | (__| | | |  __/     Recipes:  https://docs.lmcache.ai/recipes
+|_____|_|  |_|  \____\__,_|\___|_| |_|\___|     LinkedIn: https://www.linkedin.com/company/lmcache-lab
+Set LMCACHE_DISABLE_BANNER=1 to hide this banner.
+
+/srv/kv-lab/venv/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.16) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/srv/kv-lab/venv/lib/python3.11/site-packages/google/auth/transport/grpc.py:43: FutureWarning: grpcio < 1.83.0 does not support Post-Quantum Cryptography (PQC). Support for non-PQC environments is deprecated. In April 2027, google-auth will raise its minimum requirements to enforce grpcio >= 1.83.0. For more details on Google Cloud's post-quantum security migration, visit: https://cloud.google.com/security/resources/post-quantum-cryptography
+  warnings.warn(
+/srv/kv-lab/venv/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.16) which Google will stop supporting in new releases of google.cloud.bigtable_admin_v2 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.bigtable_admin_v2 past that date.
+  warnings.warn(message, FutureWarning)
+/srv/kv-lab/venv/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.16) which Google will stop supporting in new releases of google.cloud.bigtable_v2 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.bigtable_v2 past that date.
+  warnings.warn(message, FutureWarning)
+/srv/kv-lab/venv/lib/python3.11/site-packages/google/api_core/_python_version_support.py:254: FutureWarning: You are using a Python version (3.11.16) which Google will stop supporting in new releases of google.cloud.monitoring_v3 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.monitoring_v3 past that date.
+  warnings.warn(message, FutureWarning)
+[32;20m[2026-12-15 16:49:13,133] LMCache INFO:[0m Discovered API module: cache_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,134] LMCache INFO:[0m Discovered API module: env_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,135] LMCache INFO:[0m Discovered API module: loglevel_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,135] LMCache INFO:[0m Discovered API module: metrics_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,137] LMCache INFO:[0m Discovered API module: periodic_thread_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,137] LMCache INFO:[0m Discovered API module: run_script_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,138] LMCache INFO:[0m Discovered API module: thread_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,140] LMCache INFO:[0m Discovered API module: common_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,141] LMCache INFO:[0m Discovered API module: config_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,142] LMCache INFO:[0m Discovered API module: info_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,145] LMCache INFO:[0m Discovered API module: l1_reconfigure_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,146] LMCache INFO:[0m Discovered API module: quota_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,149] LMCache INFO:[0m Discovered API module: reconfigure_api [3m(router_discovery.py:53:lmcache.v1.utils.router_discovery)[0m
+[32;20m[2026-12-15 16:49:13,171] LMCache INFO:[0m CudaPinMemoryBackend: using torch cudart [3m(pin_memory.py:91:lmcache.v1.platform.devices.cuda.pin_memory)[0m
+[32;20m[2026-12-15 16:49:13,172] LMCache INFO:[0m Starting LMCache HTTP server on http://127.0.0.1:35831 [3m(http_server.py:358:lmcache.v1.multiprocess.http_server)[0m
+INFO:     Started server process [1817128]
+INFO:     Waiting for application startup.
+[32;20m[2026-12-15 16:49:13,184] LMCache INFO:[0m Starting LMCache HTTP server... (accelerator available: True) [3m(http_server.py:149:lmcache.v1.multiprocess.http_server)[0m
+[32;20m[2026-12-15 16:49:13,191] LMCache INFO:[0m gRPC OpenTelemetry runtime metrics are enabled [3m(otel_init.py:341:lmcache.v1.mp_observability.otel_init)[0m
+[32;20m[2026-12-15 16:49:13,191] LMCache INFO:[0m OTel MeterProvider initialised with Prometheus fallback (standalone metrics HTTP server disabled; /metrics must be exposed by the caller), resource={'telemetry.sdk.language': 'python', 'telemetry.sdk.name': 'opentelemetry', 'telemetry.sdk.version': '1.40.0', 'service.instance.id': 'ed806cad-6476-4670-8909-1b82e4467d6f', 'service.name': 'unknown_service'} [3m(otel_init.py:157:lmcache.v1.mp_observability.otel_init)[0m
+[32;20m[2026-12-15 16:49:14,178] LMCache INFO:[0m Starting L1EvictionController... [3m(eviction_controller.py:53:lmcache.v1.distributed.storage_controllers.eviction_controller)[0m
+[32;20m[2026-12-15 16:49:14,179] LMCache INFO:[0m Starting L2EvictionController... [3m(eviction_controller.py:250:lmcache.v1.distributed.storage_controllers.eviction_controller)[0m
+[32;20m[2026-12-15 16:49:14,179] LMCache INFO:[0m Starting StoreController... [3m(store_controller.py:346:lmcache.v1.distributed.storage_controllers.store_controller)[0m
+[32;20m[2026-12-15 16:49:14,180] LMCache INFO:[0m Starting PrefetchController... [3m(prefetch_controller.py:945:lmcache.v1.distributed.storage_controllers.prefetch_controller)[0m
+[32;20m[2026-12-15 16:49:14,180] LMCache INFO:[0m Using blake3 hash function [3m(token_hasher.py:113:lmcache.v1.common.token_hasher)[0m
+[32;20m[2026-12-15 16:49:14,181] LMCache INFO:[0m Computed NONE_HASH=b"~>\xff\x9e\xf7a:P4\x0e\xb1&w\xee\x03\xb8:\xc7Y\xfc\xba\x9b\xb3'\x05\xf0rH\xd5mG;" using hash function [3m(token_hasher.py:214:lmcache.v1.common.token_hasher)[0m
+[32;20m[2026-12-15 16:49:14,181] LMCache INFO:[0m TokenHasher initialized: chunk_size=512, hash_algorithm=blake3 [3m(token_hasher.py:101:lmcache.v1.common.token_hasher)[0m
+[32;20m[2026-12-15 16:49:14,182] LMCache INFO:[0m PeriodicThread SessionManager-cleanup-thread-7f153336d710 entering main loop (interval=60.0s) [3m(periodic_thread.py:312:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:14,182] LMCache INFO:[0m Started PeriodicThread: SessionManager-cleanup-thread-7f153336d710 (level=medium, interval=60.0s, init_wait=0.0s) [3m(periodic_thread.py:254:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:14,197] LMCache INFO:[0m PeriodicThread DeviceHostFuncDispatcher entering main loop (interval=0.0s) [3m(periodic_thread.py:312:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:14,198] LMCache INFO:[0m Started PeriodicThread: DeviceHostFuncDispatcher (level=high, interval=0.0s, init_wait=0.0s) [3m(periodic_thread.py:254:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:14,198] LMCache INFO:[0m LMCache fd channel listening on /dev/shm/lmcache_fd_39705.sock [3m(fd_channel.py:107:lmcache.v1.platform.fd_channel)[0m
+[32;20m[2026-12-15 16:49:14,198] LMCache INFO:[0m LMCache KV load policy: DEFAULT [3m(kv_load_policy.py:144:lmcache.v1.multiprocess.kv_load_policy)[0m
+[32;20m[2026-12-15 16:49:14,199] LMCache INFO:[0m PeriodicThread lmcache-mp-worker-reaper entering main loop (interval=30.0s) [3m(periodic_thread.py:312:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:14,199] LMCache INFO:[0m Started PeriodicThread: lmcache-mp-worker-reaper (level=medium, interval=30.0s, init_wait=0.0s) [3m(periodic_thread.py:254:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:14,199] LMCache INFO:[0m Composed 5 engine modules: lmcache_driven_transfer(dependencies=[]); lookup(dependencies=[]); p2p_controller(dependencies=[]); kv_events(dependencies=[lmcache_driven_transfer, engine_driven_transfer]); management(dependencies=[]) [3m(server.py:292:lmcache.v1.multiprocess.server)[0m
+[32;20m[2026-12-15 16:49:14,205] LMCache INFO:[0m pygrpc-native is not installed; using the aio gRPC server [3m(server_builder.py:41:lmcache.v1.multiprocess.transport.grpc_impl.server_builder)[0m
+[32;20m[2026-12-15 16:49:14,205] LMCache INFO:[0m Created AffinityThreadPool 'grpc-affinity' with 1 worker slots: up to 1 distinct affinity keys each bind to their own thread before slots are shared. Compare this against the number of clients expected to connect to confirm routing. [3m(affinity_pool.py:60:lmcache.v1.multiprocess.affinity_pool)[0m
+[32;20m[2026-12-15 16:49:14,222] LMCache INFO:[0m LMCache grpc cache server is running on 127.0.0.1:39705 [3m(server.py:493:lmcache.v1.multiprocess.server)[0m
+[32;20m[2026-12-15 16:49:14,223] LMCache INFO:[0m LMCache gRPC cache server (aio) is running on grpc://127.0.0.1:39705 [3m(aio_server.py:250:lmcache.v1.multiprocess.transport.grpc_impl.aio_server)[0m
+[32;20m[2026-12-15 16:49:14,223] LMCache INFO:[0m LMCache cache server is running... [3m(server.py:512:lmcache.v1.multiprocess.server)[0m
+[32;20m[2026-12-15 16:49:14,223] LMCache INFO:[0m LMCache HTTP server initialized [3m(http_server.py:241:lmcache.v1.multiprocess.http_server)[0m
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:35831 (Press CTRL+C to quit)
+INFO:     127.0.0.1:49648 - "GET /openapi.json HTTP/1.1" 200 OK
+[32;20m[2026-12-15 16:49:37,096] LMCache INFO:[0m Engine KV Format: EngineKVFormat.NL_X_NB_BS_NH_CS NL x [NB, BS, NH, CS] [3m(detection.py:69:lmcache.v1.common.kv_format.detection)[0m
+[32;20m[2026-12-15 16:49:37,098] LMCache INFO:[0m Engine KV Format: EngineKVFormat.NL_X_NB_BS_NH_CS NL x [NB, BS, NH, CS] [3m(detection.py:69:lmcache.v1.common.kv_format.detection)[0m
+[32;20m[2026-12-15 16:49:37,098] LMCache INFO:[0m Group 0 first-layer tensor: layer_idx=0 shape=(4171, 16, 8, 256) stride=(32768, 2048, 256, 1) is_contiguous=True dtype=torch.bfloat16 device=cuda:0 storage_offset=0 numel=136675328 storage_nbytes=9840623616 padding_per_block=0 [3m(utils.py:649:lmcache.v1.common.utils)[0m
+[32;20m[2026-12-15 16:49:37,098] LMCache INFO:[0m KV layer groups: ---
+KernelGroupInfo(layers=36, indices=0-35, shape_desc=(kv=1, nl=36, nb=4171, bs=16, nh=8, hs=256, element_size=2, block_stride_elems=32768), dtype=torch.bfloat16, tokens_per_block=16, slots_per_block=16, engine_group_idx=0, sw_size_tokens=-1)
+--- [3m(kv_layer_groups.py:473:lmcache.v1.common.kv_layer_groups)[0m
+[32;20m[2026-12-15 16:49:37,745] LMCache INFO:[0m Using blake3 hash function [3m(token_hasher.py:113:lmcache.v1.common.token_hasher)[0m
+[32;20m[2026-12-15 16:49:37,745] LMCache INFO:[0m Initialized cuda stream on device cuda:0 [3m(cache_context.py:473:lmcache.v1.platform.devices.cuda.cache_context)[0m
+[32;20m[2026-12-15 16:49:37,746] LMCache INFO:[0m Computed NONE_HASH=b"~>\xff\x9e\xf7a:P4\x0e\xb1&w\xee\x03\xb8:\xc7Y\xfc\xba\x9b\xb3'\x05\xf0rH\xd5mG;" using hash function [3m(token_hasher.py:214:lmcache.v1.common.token_hasher)[0m
+[32;20m[2026-12-15 16:49:37,746] LMCache INFO:[0m TokenHasher initialized: chunk_size=512, hash_algorithm=blake3 [3m(token_hasher.py:101:lmcache.v1.common.token_hasher)[0m
+[32;20m[2026-12-15 16:49:37,747] LMCache INFO:[0m Registered KV cache for GPU ID 1367432000123762361 with 36 layers [3m(lmcache_driven_transfer.py:683:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+[33;20m[2026-12-15 16:49:40,127] LMCache WARNING:[0m Session cmpl-bf6359cb4a6553ec-0-815be450 has no lookup ipc key, skipping touch [3m(lookup.py:779:lmcache.v1.multiprocess.modules.lookup)[0m
+[32;20m[2026-12-15 16:49:40,709] LMCache INFO:[0m AffinityThreadPool: affinity_key=-5965898519108998908 assigned to worker slot 0 of 1 (thread grpc-affinity-0); 1 distinct key(s) now bound [3m(affinity_pool.py:108:lmcache.v1.multiprocess.affinity_pool)[0m
+[31;20m[2026-12-15 16:49:40,713] LMCache ERROR:[0m Cannot store keys due to exception [3m(lmcache_driven_transfer.py:995:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+Traceback (most recent call last):
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py", line 968, in store_with_chunk_mask
+    cache_context.transfer_object_group(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/platform/base/cache_context.py", line 424, in transfer_object_group
+    self._object_group_transfer(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/dispatch.py", line 75, in transfer_kv_per_object_group
+    and direct_transfer_supported(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/direct_copy.py", line 94, in direct_transfer_supported
+    if not device_ops.direct_copy_format_supported(engine_kv_format, shape_desc):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: direct_copy_format_supported(): incompatible function arguments. The following argument types are supported:
+    1. (engine_kv_format: typing.SupportsInt | typing.SupportsIndex, shape_desc: PageBufferShapeDesc) -> bool
+
+Invoked with: <EngineKVFormat.NL_X_NB_BS_NH_CS: 13>, <lmcache.lmcache_native.PageBufferShapeDesc object at 0x7f15302029f0>
+[31;20m[2026-12-15 16:49:41,478] LMCache ERROR:[0m Cannot store keys due to exception [3m(lmcache_driven_transfer.py:995:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+Traceback (most recent call last):
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py", line 968, in store_with_chunk_mask
+    cache_context.transfer_object_group(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/platform/base/cache_context.py", line 424, in transfer_object_group
+    self._object_group_transfer(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/dispatch.py", line 75, in transfer_kv_per_object_group
+    and direct_transfer_supported(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/direct_copy.py", line 94, in direct_transfer_supported
+    if not device_ops.direct_copy_format_supported(engine_kv_format, shape_desc):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: direct_copy_format_supported(): incompatible function arguments. The following argument types are supported:
+    1. (engine_kv_format: typing.SupportsInt | typing.SupportsIndex, shape_desc: PageBufferShapeDesc) -> bool
+
+Invoked with: <EngineKVFormat.NL_X_NB_BS_NH_CS: 13>, <lmcache.lmcache_native.PageBufferShapeDesc object at 0x7f15302029f0>
+[31;20m[2026-12-15 16:49:42,267] LMCache ERROR:[0m Cannot store keys due to exception [3m(lmcache_driven_transfer.py:995:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+Traceback (most recent call last):
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py", line 968, in store_with_chunk_mask
+    cache_context.transfer_object_group(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/platform/base/cache_context.py", line 424, in transfer_object_group
+    self._object_group_transfer(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/dispatch.py", line 75, in transfer_kv_per_object_group
+    and direct_transfer_supported(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/direct_copy.py", line 94, in direct_transfer_supported
+    if not device_ops.direct_copy_format_supported(engine_kv_format, shape_desc):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: direct_copy_format_supported(): incompatible function arguments. The following argument types are supported:
+    1. (engine_kv_format: typing.SupportsInt | typing.SupportsIndex, shape_desc: PageBufferShapeDesc) -> bool
+
+Invoked with: <EngineKVFormat.NL_X_NB_BS_NH_CS: 13>, <lmcache.lmcache_native.PageBufferShapeDesc object at 0x7f15302029f0>
+[31;20m[2026-12-15 16:49:43,100] LMCache ERROR:[0m Cannot store keys due to exception [3m(lmcache_driven_transfer.py:995:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+Traceback (most recent call last):
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py", line 968, in store_with_chunk_mask
+    cache_context.transfer_object_group(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/platform/base/cache_context.py", line 424, in transfer_object_group
+    self._object_group_transfer(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/dispatch.py", line 75, in transfer_kv_per_object_group
+    and direct_transfer_supported(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/direct_copy.py", line 94, in direct_transfer_supported
+    if not device_ops.direct_copy_format_supported(engine_kv_format, shape_desc):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: direct_copy_format_supported(): incompatible function arguments. The following argument types are supported:
+    1. (engine_kv_format: typing.SupportsInt | typing.SupportsIndex, shape_desc: PageBufferShapeDesc) -> bool
+
+Invoked with: <EngineKVFormat.NL_X_NB_BS_NH_CS: 13>, <lmcache.lmcache_native.PageBufferShapeDesc object at 0x7f15302029f0>
+[31;20m[2026-12-15 16:49:43,955] LMCache ERROR:[0m Cannot store keys due to exception [3m(lmcache_driven_transfer.py:995:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+Traceback (most recent call last):
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py", line 968, in store_with_chunk_mask
+    cache_context.transfer_object_group(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/platform/base/cache_context.py", line 424, in transfer_object_group
+    self._object_group_transfer(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/dispatch.py", line 75, in transfer_kv_per_object_group
+    and direct_transfer_supported(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/direct_copy.py", line 94, in direct_transfer_supported
+    if not device_ops.direct_copy_format_supported(engine_kv_format, shape_desc):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: direct_copy_format_supported(): incompatible function arguments. The following argument types are supported:
+    1. (engine_kv_format: typing.SupportsInt | typing.SupportsIndex, shape_desc: PageBufferShapeDesc) -> bool
+
+Invoked with: <EngineKVFormat.NL_X_NB_BS_NH_CS: 13>, <lmcache.lmcache_native.PageBufferShapeDesc object at 0x7f15302029f0>
+[31;20m[2026-12-15 16:49:43,998] LMCache ERROR:[0m Cannot store keys due to exception [3m(lmcache_driven_transfer.py:995:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+Traceback (most recent call last):
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py", line 968, in store_with_chunk_mask
+    cache_context.transfer_object_group(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/platform/base/cache_context.py", line 424, in transfer_object_group
+    self._object_group_transfer(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/dispatch.py", line 75, in transfer_kv_per_object_group
+    and direct_transfer_supported(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/direct_copy.py", line 94, in direct_transfer_supported
+    if not device_ops.direct_copy_format_supported(engine_kv_format, shape_desc):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: direct_copy_format_supported(): incompatible function arguments. The following argument types are supported:
+    1. (engine_kv_format: typing.SupportsInt | typing.SupportsIndex, shape_desc: PageBufferShapeDesc) -> bool
+
+Invoked with: <EngineKVFormat.NL_X_NB_BS_NH_CS: 13>, <lmcache.lmcache_native.PageBufferShapeDesc object at 0x7f15302029f0>
+[31;20m[2026-12-15 16:49:44,817] LMCache ERROR:[0m Cannot store keys due to exception [3m(lmcache_driven_transfer.py:995:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+Traceback (most recent call last):
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py", line 968, in store_with_chunk_mask
+    cache_context.transfer_object_group(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/platform/base/cache_context.py", line 424, in transfer_object_group
+    self._object_group_transfer(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/dispatch.py", line 75, in transfer_kv_per_object_group
+    and direct_transfer_supported(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/direct_copy.py", line 94, in direct_transfer_supported
+    if not device_ops.direct_copy_format_supported(engine_kv_format, shape_desc):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: direct_copy_format_supported(): incompatible function arguments. The following argument types are supported:
+    1. (engine_kv_format: typing.SupportsInt | typing.SupportsIndex, shape_desc: PageBufferShapeDesc) -> bool
+
+Invoked with: <EngineKVFormat.NL_X_NB_BS_NH_CS: 13>, <lmcache.lmcache_native.PageBufferShapeDesc object at 0x7f15302029f0>
+[31;20m[2026-12-15 16:49:44,852] LMCache ERROR:[0m Cannot store keys due to exception [3m(lmcache_driven_transfer.py:995:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+Traceback (most recent call last):
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/modules/lmcache_driven_transfer.py", line 968, in store_with_chunk_mask
+    cache_context.transfer_object_group(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/platform/base/cache_context.py", line 424, in transfer_object_group
+    self._object_group_transfer(
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/dispatch.py", line 75, in transfer_kv_per_object_group
+    and direct_transfer_supported(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/srv/kv-lab/build/overlay/lmcache/v1/multiprocess/object_group_transfer/direct_copy.py", line 94, in direct_transfer_supported
+    if not device_ops.direct_copy_format_supported(engine_kv_format, shape_desc):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: direct_copy_format_supported(): incompatible function arguments. The following argument types are supported:
+    1. (engine_kv_format: typing.SupportsInt | typing.SupportsIndex, shape_desc: PageBufferShapeDesc) -> bool
+
+Invoked with: <EngineKVFormat.NL_X_NB_BS_NH_CS: 13>, <lmcache.lmcache_native.PageBufferShapeDesc object at 0x7f15302029f0>
+[32;20m[2026-12-15 16:49:45,638] LMCache INFO:[0m Unregistered KV cache for GPU ID 1367432000123762361 [3m(lmcache_driven_transfer.py:712:lmcache.v1.multiprocess.modules.lmcache_driven_transfer)[0m
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+[32;20m[2026-12-15 16:49:46,426] LMCache INFO:[0m Shutting down LMCache HTTP server... [3m(http_server.py:246:lmcache.v1.multiprocess.http_server)[0m
+[32;20m[2026-12-15 16:49:46,430] LMCache INFO:[0m Stopping PeriodicThread: lmcache-mp-worker-reaper [3m(periodic_thread.py:276:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:46,430] LMCache INFO:[0m PeriodicThread lmcache-mp-worker-reaper loop stopped [3m(periodic_thread.py:382:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:46,431] LMCache INFO:[0m Stopping PeriodicThread: DeviceHostFuncDispatcher [3m(periodic_thread.py:276:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:46,431] LMCache INFO:[0m PeriodicThread DeviceHostFuncDispatcher loop stopped [3m(periodic_thread.py:382:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:46,432] LMCache INFO:[0m Stopping PeriodicThread: SessionManager-cleanup-thread-7f153336d710 [3m(periodic_thread.py:276:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:46,432] LMCache INFO:[0m PeriodicThread SessionManager-cleanup-thread-7f153336d710 loop stopped [3m(periodic_thread.py:382:lmcache.v1.common.periodic_thread)[0m
+[32;20m[2026-12-15 16:49:46,848] LMCache INFO:[0m MPCacheServer closed [3m(server.py:149:lmcache.v1.multiprocess.server)[0m
+[32;20m[2026-12-15 16:49:46,899] LMCache INFO:[0m LMCache HTTP server stopped [3m(http_server.py:264:lmcache.v1.multiprocess.http_server)[0m
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1817128]

@@ -1,0 +1,4 @@
+[32;20m[2026-12-15 14:49:20,474] LMCache INFO:[0m torch_dev=StubCPUDevice(device_type=cpu), torch_device_type=cpu [3m(_device_detect.py:311:lmcache.v1.platform._device_detect)[0m
+[32;20m[2026-12-15 14:49:20,478] LMCache INFO:[0m LMCache KV load policy: DEFAULT [3m(kv_load_policy.py:144:lmcache.v1.multiprocess.kv_load_policy)[0m
+[32;20m[2026-12-15 14:49:20,479] LMCache INFO:[0m LMCache KV load policy: plugin:RecentPrefixPolicy [3m(kv_load_policy.py:144:lmcache.v1.multiprocess.kv_load_policy)[0m
+0.5.9 DEFAULT and RecentPrefixPolicy: [[True, True, True, True, True, False], [False, True, False, True, True, False]]

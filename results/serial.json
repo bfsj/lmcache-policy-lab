@@ -1,0 +1,678 @@
+{
+  "conversation": [
+    {
+      "requests": 12031,
+      "eligible": 12031,
+      "host_blocks": 64,
+      "gpu_blocks": 0,
+      "policies": {
+        "default": {
+          "probes": 12031,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 5751296,
+          "lost_tokens": 0,
+          "empty_probes": 798
+        },
+        "min1024": {
+          "probes": 10677,
+          "skipped": 1354,
+          "lost_hit_requests": 1269,
+          "reused_tokens": 5101568,
+          "lost_tokens": 649728,
+          "empty_probes": 713
+        },
+        "recent16": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 5751296,
+          "lost_tokens": 0,
+          "empty_probes": 797
+        },
+        "recent256": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 5751296,
+          "lost_tokens": 0,
+          "empty_probes": 797
+        },
+        "next256": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 5751296,
+          "lost_tokens": 0,
+          "empty_probes": 797
+        },
+        "next2048": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 5751296,
+          "lost_tokens": 0,
+          "empty_probes": 797
+        }
+      }
+    },
+    {
+      "requests": 12031,
+      "eligible": 12031,
+      "host_blocks": 512,
+      "gpu_blocks": 0,
+      "policies": {
+        "default": {
+          "probes": 12031,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 6232576,
+          "lost_tokens": 0,
+          "empty_probes": 1
+        },
+        "min1024": {
+          "probes": 10677,
+          "skipped": 1354,
+          "lost_hit_requests": 1354,
+          "reused_tokens": 5539328,
+          "lost_tokens": 693248,
+          "empty_probes": 1
+        },
+        "recent16": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 6232576,
+          "lost_tokens": 0,
+          "empty_probes": 0
+        },
+        "recent256": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 6232576,
+          "lost_tokens": 0,
+          "empty_probes": 0
+        },
+        "next256": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 6232576,
+          "lost_tokens": 0,
+          "empty_probes": 0
+        },
+        "next2048": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 6232576,
+          "lost_tokens": 0,
+          "empty_probes": 0
+        }
+      }
+    },
+    {
+      "requests": 12031,
+      "eligible": 12031,
+      "host_blocks": 2048,
+      "gpu_blocks": 0,
+      "policies": {
+        "default": {
+          "probes": 12031,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 8197632,
+          "lost_tokens": 0,
+          "empty_probes": 1
+        },
+        "min1024": {
+          "probes": 10677,
+          "skipped": 1354,
+          "lost_hit_requests": 1354,
+          "reused_tokens": 7504384,
+          "lost_tokens": 693248,
+          "empty_probes": 1
+        },
+        "recent16": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 8197632,
+          "lost_tokens": 0,
+          "empty_probes": 0
+        },
+        "recent256": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 8197632,
+          "lost_tokens": 0,
+          "empty_probes": 0
+        },
+        "next256": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 8197632,
+          "lost_tokens": 0,
+          "empty_probes": 0
+        },
+        "next2048": {
+          "probes": 12030,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 8197632,
+          "lost_tokens": 0,
+          "empty_probes": 0
+        }
+      }
+    },
+    {
+      "requests": 12031,
+      "eligible": 11253,
+      "host_blocks": 512,
+      "gpu_blocks": 16,
+      "policies": {
+        "default": {
+          "probes": 11253,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2724864,
+          "lost_tokens": 0,
+          "empty_probes": 6065
+        },
+        "min1024": {
+          "probes": 10148,
+          "skipped": 1105,
+          "lost_hit_requests": 578,
+          "reused_tokens": 2428928,
+          "lost_tokens": 295936,
+          "empty_probes": 5538
+        },
+        "recent16": {
+          "probes": 11252,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2724864,
+          "lost_tokens": 0,
+          "empty_probes": 6064
+        },
+        "recent256": {
+          "probes": 11252,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2724864,
+          "lost_tokens": 0,
+          "empty_probes": 6064
+        },
+        "next256": {
+          "probes": 5214,
+          "skipped": 6039,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2724864,
+          "lost_tokens": 0,
+          "empty_probes": 26
+        },
+        "next2048": {
+          "probes": 6525,
+          "skipped": 4728,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2724864,
+          "lost_tokens": 0,
+          "empty_probes": 1337
+        }
+      }
+    },
+    {
+      "requests": 12031,
+      "eligible": 10762,
+      "host_blocks": 512,
+      "gpu_blocks": 64,
+      "policies": {
+        "default": {
+          "probes": 10762,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 481280,
+          "lost_tokens": 0,
+          "empty_probes": 9956
+        },
+        "min1024": {
+          "probes": 9831,
+          "skipped": 931,
+          "lost_hit_requests": 87,
+          "reused_tokens": 436736,
+          "lost_tokens": 44544,
+          "empty_probes": 9112
+        },
+        "recent16": {
+          "probes": 10761,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 481280,
+          "lost_tokens": 0,
+          "empty_probes": 9955
+        },
+        "recent256": {
+          "probes": 10761,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 481280,
+          "lost_tokens": 0,
+          "empty_probes": 9955
+        },
+        "next256": {
+          "probes": 850,
+          "skipped": 9912,
+          "lost_hit_requests": 0,
+          "reused_tokens": 481280,
+          "lost_tokens": 0,
+          "empty_probes": 44
+        },
+        "next2048": {
+          "probes": 2986,
+          "skipped": 7776,
+          "lost_hit_requests": 0,
+          "reused_tokens": 481280,
+          "lost_tokens": 0,
+          "empty_probes": 2180
+        }
+      }
+    },
+    {
+      "requests": 12031,
+      "eligible": 10762,
+      "host_blocks": 2048,
+      "gpu_blocks": 64,
+      "policies": {
+        "default": {
+          "probes": 10762,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2446336,
+          "lost_tokens": 0,
+          "empty_probes": 9770
+        },
+        "min1024": {
+          "probes": 9831,
+          "skipped": 931,
+          "lost_hit_requests": 106,
+          "reused_tokens": 2392064,
+          "lost_tokens": 54272,
+          "empty_probes": 8945
+        },
+        "recent16": {
+          "probes": 10761,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2446336,
+          "lost_tokens": 0,
+          "empty_probes": 9769
+        },
+        "recent256": {
+          "probes": 10761,
+          "skipped": 1,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2446336,
+          "lost_tokens": 0,
+          "empty_probes": 9769
+        },
+        "next256": {
+          "probes": 850,
+          "skipped": 9912,
+          "lost_hit_requests": 142,
+          "reused_tokens": 1091072,
+          "lost_tokens": 1355264,
+          "empty_probes": 0
+        },
+        "next2048": {
+          "probes": 2986,
+          "skipped": 7776,
+          "lost_hit_requests": 0,
+          "reused_tokens": 2446336,
+          "lost_tokens": 0,
+          "empty_probes": 1994
+        }
+      }
+    }
+  ],
+  "toolagent": [
+    {
+      "requests": 23608,
+      "eligible": 23608,
+      "host_blocks": 64,
+      "gpu_blocks": 0,
+      "policies": {
+        "default": {
+          "probes": 23608,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 56925184,
+          "lost_tokens": 0,
+          "empty_probes": 4005
+        },
+        "min1024": {
+          "probes": 22369,
+          "skipped": 1239,
+          "lost_hit_requests": 1129,
+          "reused_tokens": 56347136,
+          "lost_tokens": 578048,
+          "empty_probes": 3895
+        },
+        "recent16": {
+          "probes": 23604,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 56925184,
+          "lost_tokens": 0,
+          "empty_probes": 4001
+        },
+        "recent256": {
+          "probes": 23604,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 56925184,
+          "lost_tokens": 0,
+          "empty_probes": 4001
+        },
+        "next256": {
+          "probes": 23588,
+          "skipped": 20,
+          "lost_hit_requests": 0,
+          "reused_tokens": 56925184,
+          "lost_tokens": 0,
+          "empty_probes": 3985
+        },
+        "next2048": {
+          "probes": 23593,
+          "skipped": 15,
+          "lost_hit_requests": 0,
+          "reused_tokens": 56925184,
+          "lost_tokens": 0,
+          "empty_probes": 3990
+        }
+      }
+    },
+    {
+      "requests": 23608,
+      "eligible": 23608,
+      "host_blocks": 512,
+      "gpu_blocks": 0,
+      "policies": {
+        "default": {
+          "probes": 23608,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 70922240,
+          "lost_tokens": 0,
+          "empty_probes": 60
+        },
+        "min1024": {
+          "probes": 22369,
+          "skipped": 1239,
+          "lost_hit_requests": 1239,
+          "reused_tokens": 70287872,
+          "lost_tokens": 634368,
+          "empty_probes": 60
+        },
+        "recent16": {
+          "probes": 23604,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 70922240,
+          "lost_tokens": 0,
+          "empty_probes": 56
+        },
+        "recent256": {
+          "probes": 23604,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 70922240,
+          "lost_tokens": 0,
+          "empty_probes": 56
+        },
+        "next256": {
+          "probes": 23588,
+          "skipped": 20,
+          "lost_hit_requests": 0,
+          "reused_tokens": 70922240,
+          "lost_tokens": 0,
+          "empty_probes": 40
+        },
+        "next2048": {
+          "probes": 23593,
+          "skipped": 15,
+          "lost_hit_requests": 0,
+          "reused_tokens": 70922240,
+          "lost_tokens": 0,
+          "empty_probes": 45
+        }
+      }
+    },
+    {
+      "requests": 23608,
+      "eligible": 23608,
+      "host_blocks": 2048,
+      "gpu_blocks": 0,
+      "policies": {
+        "default": {
+          "probes": 23608,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 73121280,
+          "lost_tokens": 0,
+          "empty_probes": 17
+        },
+        "min1024": {
+          "probes": 22369,
+          "skipped": 1239,
+          "lost_hit_requests": 1239,
+          "reused_tokens": 72486912,
+          "lost_tokens": 634368,
+          "empty_probes": 17
+        },
+        "recent16": {
+          "probes": 23604,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 73121280,
+          "lost_tokens": 0,
+          "empty_probes": 13
+        },
+        "recent256": {
+          "probes": 23604,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 73121280,
+          "lost_tokens": 0,
+          "empty_probes": 13
+        },
+        "next256": {
+          "probes": 23588,
+          "skipped": 20,
+          "lost_hit_requests": 3,
+          "reused_tokens": 73116672,
+          "lost_tokens": 4608,
+          "empty_probes": 0
+        },
+        "next2048": {
+          "probes": 23593,
+          "skipped": 15,
+          "lost_hit_requests": 0,
+          "reused_tokens": 73121280,
+          "lost_tokens": 0,
+          "empty_probes": 2
+        }
+      }
+    },
+    {
+      "requests": 23608,
+      "eligible": 20903,
+      "host_blocks": 512,
+      "gpu_blocks": 16,
+      "policies": {
+        "default": {
+          "probes": 20903,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 41642496,
+          "lost_tokens": 0,
+          "empty_probes": 6247
+        },
+        "min1024": {
+          "probes": 17997,
+          "skipped": 2906,
+          "lost_hit_requests": 801,
+          "reused_tokens": 41232384,
+          "lost_tokens": 410112,
+          "empty_probes": 4142
+        },
+        "recent16": {
+          "probes": 20899,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 41642496,
+          "lost_tokens": 0,
+          "empty_probes": 6243
+        },
+        "recent256": {
+          "probes": 20899,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 41642496,
+          "lost_tokens": 0,
+          "empty_probes": 6243
+        },
+        "next256": {
+          "probes": 16646,
+          "skipped": 4257,
+          "lost_hit_requests": 0,
+          "reused_tokens": 41642496,
+          "lost_tokens": 0,
+          "empty_probes": 1990
+        },
+        "next2048": {
+          "probes": 17563,
+          "skipped": 3340,
+          "lost_hit_requests": 0,
+          "reused_tokens": 41642496,
+          "lost_tokens": 0,
+          "empty_probes": 2907
+        }
+      }
+    },
+    {
+      "requests": 23608,
+      "eligible": 18324,
+      "host_blocks": 512,
+      "gpu_blocks": 64,
+      "policies": {
+        "default": {
+          "probes": 18324,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 13997056,
+          "lost_tokens": 0,
+          "empty_probes": 14367
+        },
+        "min1024": {
+          "probes": 13534,
+          "skipped": 4790,
+          "lost_hit_requests": 112,
+          "reused_tokens": 13939712,
+          "lost_tokens": 57344,
+          "empty_probes": 9689
+        },
+        "recent16": {
+          "probes": 18320,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 13997056,
+          "lost_tokens": 0,
+          "empty_probes": 14363
+        },
+        "recent256": {
+          "probes": 18320,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 13997056,
+          "lost_tokens": 0,
+          "empty_probes": 14363
+        },
+        "next256": {
+          "probes": 7683,
+          "skipped": 10641,
+          "lost_hit_requests": 0,
+          "reused_tokens": 13997056,
+          "lost_tokens": 0,
+          "empty_probes": 3726
+        },
+        "next2048": {
+          "probes": 9829,
+          "skipped": 8495,
+          "lost_hit_requests": 0,
+          "reused_tokens": 13997056,
+          "lost_tokens": 0,
+          "empty_probes": 5872
+        }
+      }
+    },
+    {
+      "requests": 23608,
+      "eligible": 18324,
+      "host_blocks": 2048,
+      "gpu_blocks": 64,
+      "policies": {
+        "default": {
+          "probes": 18324,
+          "skipped": 0,
+          "lost_hit_requests": 0,
+          "reused_tokens": 16196096,
+          "lost_tokens": 0,
+          "empty_probes": 14110
+        },
+        "min1024": {
+          "probes": 13534,
+          "skipped": 4790,
+          "lost_hit_requests": 138,
+          "reused_tokens": 16125440,
+          "lost_tokens": 70656,
+          "empty_probes": 9458
+        },
+        "recent16": {
+          "probes": 18320,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 16196096,
+          "lost_tokens": 0,
+          "empty_probes": 14106
+        },
+        "recent256": {
+          "probes": 18320,
+          "skipped": 4,
+          "lost_hit_requests": 0,
+          "reused_tokens": 16196096,
+          "lost_tokens": 0,
+          "empty_probes": 14106
+        },
+        "next256": {
+          "probes": 7683,
+          "skipped": 10641,
+          "lost_hit_requests": 158,
+          "reused_tokens": 14683648,
+          "lost_tokens": 1512448,
+          "empty_probes": 3627
+        },
+        "next2048": {
+          "probes": 9829,
+          "skipped": 8495,
+          "lost_hit_requests": 0,
+          "reused_tokens": 16196096,
+          "lost_tokens": 0,
+          "empty_probes": 5615
+        }
+      }
+    }
+  ]
+}

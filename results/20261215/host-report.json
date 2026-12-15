@@ -1,0 +1,304 @@
+{
+  "monitor": {
+    "gpu": "GPU-LAB-0",
+    "device": "NVIDIA GeForce RTX 4090",
+    "baseline_samples": 31,
+    "clean_s": 15.02,
+    "run_samples": 1239,
+    "start": "2026-12-15T08:50:32.471762+00:00",
+    "end": "2026-12-15T08:56:41.753106+00:00",
+    "duration_s": 369.28,
+    "interval_ms": 286.7,
+    "max_interval_ms": 394.7,
+    "peak_gpu_mem_MiB": 18988.8,
+    "pids": [
+      "1821229",
+      "1821818",
+      "1822928",
+      "1823357",
+      "1824162",
+      "1824649",
+      "1825409",
+      "1825901",
+      "1826898",
+      "1827675",
+      "1828390",
+      "1828924",
+      "1829752",
+      "1830232",
+      "1831161",
+      "1831618",
+      "1832331",
+      "1832789"
+    ],
+    "foreign_samples": 0
+  },
+  "counters": [
+    {
+      "probe": 3,
+      "unseen": 3
+    },
+    {
+      "probe": 3,
+      "unseen": 3
+    },
+    {
+      "probe": 3,
+      "unseen": 3
+    }
+  ],
+  "measurements": [
+    {
+      "trial": 0,
+      "kind": "prime",
+      "size": 1,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 92.7762599894777,
+        "recompute": 111.68968700803816,
+        "residual": 85.86395694874227
+      },
+      "delta_vs_default": -6.912303040735424,
+      "default_vs_recompute": -18.91342701856047
+    },
+    {
+      "trial": 0,
+      "kind": "repeat",
+      "size": 1,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 132.18851503916085,
+        "recompute": 70.35002601332963,
+        "residual": 90.59729089494795
+      },
+      "delta_vs_default": -41.5912241442129,
+      "default_vs_recompute": 61.83848902583122
+    },
+    {
+      "trial": 0,
+      "kind": "prime",
+      "size": 2,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 98.47153094597161,
+        "recompute": 157.84639702178538,
+        "residual": 111.36148287914693
+      },
+      "delta_vs_default": 12.889951933175325,
+      "default_vs_recompute": -59.37486607581377
+    },
+    {
+      "trial": 0,
+      "kind": "repeat",
+      "size": 2,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 125.98244682885706,
+        "recompute": 151.9890441559255,
+        "residual": 121.18984502740204
+      },
+      "delta_vs_default": -4.792601801455021,
+      "default_vs_recompute": -26.006597327068448
+    },
+    {
+      "trial": 0,
+      "kind": "prime",
+      "size": 4,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 179.27928804419935,
+        "recompute": 177.66046593897045,
+        "residual": 172.1680690534413
+      },
+      "delta_vs_default": -7.111218990758061,
+      "default_vs_recompute": 1.618822105228901
+    },
+    {
+      "trial": 0,
+      "kind": "repeat",
+      "size": 4,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 132.78262701351196,
+        "recompute": 187.1799420332536,
+        "residual": 102.52584295812994
+      },
+      "delta_vs_default": -30.256784055382013,
+      "default_vs_recompute": -54.397315019741654
+    },
+    {
+      "trial": 1,
+      "kind": "prime",
+      "size": 1,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 126.73344498034567,
+        "recompute": 129.38614701852202,
+        "residual": 122.03361897263676
+      },
+      "delta_vs_default": -4.699826007708907,
+      "default_vs_recompute": -2.6527020381763577
+    },
+    {
+      "trial": 1,
+      "kind": "repeat",
+      "size": 1,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 117.50248889438808,
+        "recompute": 119.0852940781042,
+        "residual": 124.55285398755223
+      },
+      "delta_vs_default": 7.050365093164146,
+      "default_vs_recompute": -1.5828051837161183
+    },
+    {
+      "trial": 1,
+      "kind": "prime",
+      "size": 2,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 145.82649187650532,
+        "recompute": 162.3272568685934,
+        "residual": 148.844255018048
+      },
+      "delta_vs_default": 3.017763141542673,
+      "default_vs_recompute": -16.50076499208808
+    },
+    {
+      "trial": 1,
+      "kind": "repeat",
+      "size": 2,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 132.82912212889642,
+        "recompute": 150.2052400028333,
+        "residual": 138.5951570700854
+      },
+      "delta_vs_default": 5.766034941188991,
+      "default_vs_recompute": -17.37611787393689
+    },
+    {
+      "trial": 1,
+      "kind": "prime",
+      "size": 4,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 185.11512503027916,
+        "recompute": 182.1393130812794,
+        "residual": 189.42624109331518
+      },
+      "delta_vs_default": 4.311116063036025,
+      "default_vs_recompute": 2.9758119489997625
+    },
+    {
+      "trial": 1,
+      "kind": "repeat",
+      "size": 4,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 135.46769402455539,
+        "recompute": 192.041578120552,
+        "residual": 139.4372850190848
+      },
+      "delta_vs_default": 3.969590994529426,
+      "default_vs_recompute": -56.57388409599662
+    },
+    {
+      "trial": 2,
+      "kind": "prime",
+      "size": 1,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 126.61200296133757,
+        "recompute": 136.60040113609284,
+        "residual": 74.05106804799289
+      },
+      "delta_vs_default": -52.56093491334468,
+      "default_vs_recompute": -9.988398174755275
+    },
+    {
+      "trial": 2,
+      "kind": "repeat",
+      "size": 1,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 132.33270507771522,
+        "recompute": 119.28573192562908,
+        "residual": 118.64109989255667
+      },
+      "delta_vs_default": -13.69160518515855,
+      "default_vs_recompute": 13.046973152086139
+    },
+    {
+      "trial": 2,
+      "kind": "prime",
+      "size": 2,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 102.57749992888421,
+        "recompute": 153.12919195275754,
+        "residual": 99.4576490484178
+      },
+      "delta_vs_default": -3.1198508804664016,
+      "default_vs_recompute": -50.55169202387333
+    },
+    {
+      "trial": 2,
+      "kind": "repeat",
+      "size": 2,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 76.90797501709312,
+        "recompute": 152.66822499688715,
+        "residual": 128.40144895017147
+      },
+      "delta_vs_default": 51.49347393307835,
+      "default_vs_recompute": -75.76024997979403
+    },
+    {
+      "trial": 2,
+      "kind": "prime",
+      "size": 4,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 178.66976000368595,
+        "recompute": 196.64217391982675,
+        "residual": 155.05863109137863
+      },
+      "delta_vs_default": -23.611128912307322,
+      "default_vs_recompute": -17.972413916140795
+    },
+    {
+      "trial": 2,
+      "kind": "repeat",
+      "size": 4,
+      "same_default": true,
+      "same_recompute": true,
+      "ttft": {
+        "default": 134.81071800924838,
+        "recompute": 193.43771401327103,
+        "residual": 134.22713696490973
+      },
+      "delta_vs_default": -0.5835810443386436,
+      "default_vs_recompute": -58.62699600402266
+    }
+  ]
+}
