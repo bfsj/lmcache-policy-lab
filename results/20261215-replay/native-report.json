@@ -1,0 +1,1008 @@
+{
+  "monitor": {
+    "gpu": "GPU-LAB-2",
+    "device": "NVIDIA GeForce RTX 4090",
+    "baseline_samples": 31,
+    "clean_s": 15.02,
+    "run_samples": 216,
+    "start": "2026-12-15T10:03:51.831279+00:00",
+    "end": "2026-12-15T10:05:08.742896+00:00",
+    "duration_s": 76.91,
+    "interval_ms": 286.7,
+    "max_interval_ms": 294.6,
+    "peak_gpu_mem_MiB": 18234.0,
+    "pids": [
+      "1929711"
+    ],
+    "foreign_samples": 0
+  },
+  "rows": [
+    {
+      "id": "hit/0/1024/8/6",
+      "control": false,
+      "local": 22660,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 22660,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/1024/8/0",
+      "control": false,
+      "local": 220,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 200,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/2048/8/5",
+      "control": false,
+      "local": 821,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 821,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/2048/4/1",
+      "control": false,
+      "local": 13,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 13,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/512/8/2",
+      "control": false,
+      "local": 15473,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 15473,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/2048/8/3",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/2048/1/0",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/512/4/1",
+      "control": false,
+      "local": 11,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 11,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/512/8/2",
+      "control": true,
+      "local": 5868,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 5868,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/3072/8/5",
+      "control": false,
+      "local": 1986,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 1986,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/512/1/0",
+      "control": true,
+      "local": 25,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 25,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/2048/8/0",
+      "control": false,
+      "local": 1,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 16,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/1024/8/1",
+      "control": true,
+      "local": 264,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 264,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/512/8/1",
+      "control": false,
+      "local": 21,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 21,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/3072/1/0",
+      "control": false,
+      "local": 5766,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 9069,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/512/8/3",
+      "control": false,
+      "local": 32313,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 785,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/3072/1/0",
+      "control": true,
+      "local": 11,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 11,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/512/8/0",
+      "control": false,
+      "local": 198,
+      "read_matches": false,
+      "read_scores_match": false,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/2048/4/3",
+      "control": false,
+      "local": 18,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 18,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/1024/4/3",
+      "control": false,
+      "local": 502,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 502,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/512/8/4",
+      "control": false,
+      "local": 16,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 16,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/1024/8/5",
+      "control": false,
+      "local": 13874,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 13874,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/2048/4/2",
+      "control": false,
+      "local": 17,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 17,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/512/8/0",
+      "control": false,
+      "local": 18,
+      "read_matches": false,
+      "read_scores_match": false,
+      "fresh": 15,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/1024/8/0",
+      "control": true,
+      "local": 220,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 220,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/2048/8/0",
+      "control": true,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/3072/4/2",
+      "control": true,
+      "local": 10161,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 10161,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/512/4/2",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 220,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/2048/4/3",
+      "control": false,
+      "local": 773,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 773,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/1024/1/0",
+      "control": true,
+      "local": 11,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 11,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/1024/8/6",
+      "control": false,
+      "local": 220,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 220,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/3072/8/7",
+      "control": false,
+      "local": 1077,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 1077,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/3072/4/1",
+      "control": false,
+      "local": 16,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 16,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/3072/8/1",
+      "control": false,
+      "local": 358,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 358,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/2048/4/3",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/512/8/2",
+      "control": false,
+      "local": 220,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 1055,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/1024/4/1",
+      "control": true,
+      "local": 715,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 715,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/1024/4/3",
+      "control": false,
+      "local": 4194,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 4194,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/512/8/0",
+      "control": false,
+      "local": 18,
+      "read_matches": false,
+      "read_scores_match": false,
+      "fresh": 15,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/2048/8/0",
+      "control": false,
+      "local": 13874,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 32313,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/512/8/3",
+      "control": false,
+      "local": 13874,
+      "read_matches": false,
+      "read_scores_match": false,
+      "fresh": 13874,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/512/8/6",
+      "control": false,
+      "local": 3460,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 6514,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/3072/8/0",
+      "control": true,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/512/8/7",
+      "control": false,
+      "local": 16,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 16,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/3072/8/1",
+      "control": false,
+      "local": 24,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 24,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/1024/4/2",
+      "control": false,
+      "local": 6771,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 6771,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/512/8/2",
+      "control": false,
+      "local": 15473,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 15473,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/1024/8/4",
+      "control": false,
+      "local": 429,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 429,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/1024/4/3",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/1024/8/2",
+      "control": false,
+      "local": 5257,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 5257,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/1024/8/1",
+      "control": false,
+      "local": 292,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 292,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/512/4/1",
+      "control": true,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/2048/8/0",
+      "control": false,
+      "local": 32313,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 32313,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/3072/8/4",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/1024/8/5",
+      "control": false,
+      "local": 358,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 358,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/3072/8/2",
+      "control": true,
+      "local": 374,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 374,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/2048/4/0",
+      "control": false,
+      "local": 32997,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 32997,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/3072/4/0",
+      "control": false,
+      "local": 5766,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 5766,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/3072/8/2",
+      "control": false,
+      "local": 2038,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 2038,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/512/8/0",
+      "control": false,
+      "local": 5257,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 5257,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/2048/1/0",
+      "control": true,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/1024/1/0",
+      "control": true,
+      "local": 2038,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 2038,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/3072/4/1",
+      "control": true,
+      "local": 960,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 960,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/512/4/3",
+      "control": false,
+      "local": 323,
+      "read_matches": false,
+      "read_scores_match": false,
+      "fresh": 323,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/3072/8/7",
+      "control": false,
+      "local": 773,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 773,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/512/8/1",
+      "control": true,
+      "local": 613,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 613,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/512/4/1",
+      "control": false,
+      "local": 22,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 21,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/2048/4/0",
+      "control": false,
+      "local": 19,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 19,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/512/4/3",
+      "control": true,
+      "local": 2087,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 2087,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/512/1/0",
+      "control": true,
+      "local": 291,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 291,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/1024/4/1",
+      "control": false,
+      "local": 13874,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 13874,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/512/8/1",
+      "control": false,
+      "local": 22,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 21,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/3072/1/0",
+      "control": true,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/512/4/0",
+      "control": false,
+      "local": 5257,
+      "read_matches": false,
+      "read_scores_match": false,
+      "fresh": 4194,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/2048/4/1",
+      "control": true,
+      "local": 5868,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 5868,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/1024/4/0",
+      "control": true,
+      "local": 17153,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 17153,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/3072/8/1",
+      "control": false,
+      "local": 358,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 358,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/2048/8/6",
+      "control": false,
+      "local": 914,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 914,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/2048/1/0",
+      "control": true,
+      "local": 1588,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 1588,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/512/1/0",
+      "control": false,
+      "local": 18,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 15,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/2048/8/3",
+      "control": false,
+      "local": 16,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 16,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/512/1/0",
+      "control": false,
+      "local": 5257,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 2155,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/3072/8/7",
+      "control": false,
+      "local": 504,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 504,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/3072/4/3",
+      "control": false,
+      "local": 82361,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 82361,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/2048/8/4",
+      "control": false,
+      "local": 2132,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 2132,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/3072/4/2",
+      "control": false,
+      "local": 6514,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 6514,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/1/2048/4/2",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/2048/8/3",
+      "control": false,
+      "local": 358,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 358,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/3072/8/1",
+      "control": false,
+      "local": 220,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 220,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/2/512/8/3",
+      "control": false,
+      "local": 2670,
+      "read_matches": true,
+      "read_scores_match": false,
+      "fresh": 2670,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/4/1024/8/7",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/1024/4/1",
+      "control": false,
+      "local": 15459,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 15459,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/2048/8/1",
+      "control": true,
+      "local": 7952,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 7952,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/1024/8/7",
+      "control": false,
+      "local": 5316,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 5316,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/0/2048/4/0",
+      "control": true,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/512/4/1",
+      "control": false,
+      "local": 21,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 21,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/3/512/4/3",
+      "control": false,
+      "local": 2701,
+      "read_matches": false,
+      "read_scores_match": false,
+      "fresh": 2701,
+      "decline_matches": true,
+      "decline_scores_match": true
+    },
+    {
+      "id": "hit/5/512/8/5",
+      "control": false,
+      "local": 198,
+      "read_matches": true,
+      "read_scores_match": true,
+      "fresh": 198,
+      "decline_matches": true,
+      "decline_scores_match": true
+    }
+  ],
+  "counts": {
+    "read_matches": 91,
+    "decline_matches": 98,
+    "read_scores_match": 82,
+    "decline_scores_match": 98
+  },
+  "native_differences": 15
+}

@@ -5,6 +5,11 @@ from lmcache.integration.vllm.lmcache_mp_connector import LMCacheMPConnector
 
 
 class AfterHitConnector(LMCacheMPConnector):
+    def choose(self, mode, n, request):
+        if mode not in ("read", "decline", "threshold"):
+            raise ValueError(mode)
+        return n > 0 and (mode == "read" or (mode == "threshold" and n >= 1024)), {}
+
     def get_num_new_matched_tokens(self, request, num_computed_tokens):
         n, asynchronous = super().get_num_new_matched_tokens(request, num_computed_tokens)
         if n is None:
@@ -15,11 +20,9 @@ class AfterHitConnector(LMCacheMPConnector):
         mode = cfg.get("lmcache.lab.mode", "read")
         if not key:
             return n, asynchronous
-        if mode not in ("read", "decline", "threshold"):
-            raise ValueError(mode)
-        take = n > 0 and (mode == "read" or (mode == "threshold" and n >= 1024))
+        take, observation = self.choose(mode, n, request)
         print("POST_HIT " + json.dumps(dict(key=key, mode=mode, local=num_computed_tokens,
-                                              available=n, accepted=n if take else 0)), flush=True)
+                                              available=n, accepted=n if take else 0, **observation)), flush=True)
         # Leave the hit range intact. The upstream update_state_after_alloc
         # frees the full lookup range when no external slots are requested.
         return (n, asynchronous) if take else (0, False)

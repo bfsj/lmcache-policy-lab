@@ -1,0 +1,34 @@
+prime -1 512 8 read {'local_compute': 4232, 'local_cache_hit': 0, 'external_kv_transfer': 0}
+prime -1 1024 8 read {'local_compute': 8328, 'local_cache_hit': 0, 'external_kv_transfer': 0}
+prime -1 2048 8 read {'local_compute': 16520, 'local_cache_hit': 0, 'external_kv_transfer': 0}
+prime -1 3072 8 read {'local_compute': 24712, 'local_cache_hit': 0, 'external_kv_transfer': 0}
+local 1 hit/0/1024/8/6 22660
+local 11 hit/3/512/1/0 25
+local 21 hit/4/512/8/4 16
+local 31 hit/5/1024/8/6 220
+local 41 hit/4/512/8/3 13874
+local 51 hit/4/1024/8/1 292
+local 61 hit/0/2048/1/0 198
+local 71 hit/1/1024/4/1 13874
+local 81 hit/0/2048/8/3 16
+local 91 hit/4/1024/8/7 198
+read 1 hit/0/1024/8/6 22660
+read 11 hit/3/512/1/0 25
+read 21 hit/4/512/8/4 16
+read 31 hit/5/1024/8/6 220
+read 41 hit/4/512/8/3 13874
+read 51 hit/4/1024/8/1 292
+read 61 hit/0/2048/1/0 198
+read 71 hit/1/1024/4/1 13874
+read 81 hit/0/2048/8/3 16
+read 91 hit/4/1024/8/7 198
+decline 1 hit/0/1024/8/6 22660
+decline 11 hit/3/512/1/0 25
+decline 21 hit/4/512/8/4 16
+decline 31 hit/5/1024/8/6 220
+decline 41 hit/4/512/8/3 13874
+decline 51 hit/4/1024/8/1 292
+decline 61 hit/0/2048/1/0 198
+decline 71 hit/1/1024/4/1 13874
+decline 81 hit/0/2048/8/3 16
+decline 91 hit/4/1024/8/7 198

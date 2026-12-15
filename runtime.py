@@ -45,13 +45,19 @@ def vllm_args(model, port, budget, context, seqs, apc):
 
 
 @contextmanager
-def service(cmd, port, log, path="/health", timeout=420):
+def service(cmd, port, log, path="/health", timeout=420, *, private_socket=None):
     with log.open("x") as out:
         print(json.dumps(cmd), file=out, flush=True)
         paths = [str(Path(__file__).resolve().parent)]
         if overlay := os.environ.get("LAB_LMCACHE_ROOT"):
             paths.append(str(Path(overlay).resolve(strict=True)))
         env = dict(os.environ, PYTHONPATH=os.pathsep.join(paths))
+        if private_socket is not None:
+            if private_socket.parent.stat().st_mode & 0o077 or "--uds" in cmd:
+                raise ValueError("Use an owner-only temporary socket directory")
+            cmd=[*cmd, "--uds", str(private_socket)]
+            env["VLLM_SERVER_DEV_MODE"]="1"
+            print("Isolated vLLM cache probe on a private Unix socket", file=out, flush=True)
         print("Module roots", env["PYTHONPATH"], file=out, flush=True)
         proc = subprocess.Popen(cmd, stdout=out, stderr=subprocess.STDOUT,
                                 start_new_session=True, env=env)
@@ -59,12 +65,20 @@ def service(cmd, port, log, path="/health", timeout=420):
             end = time.monotonic() + timeout
             while proc.poll() is None and time.monotonic() < end:
                 try:
-                    if path is None:
+                    if private_socket is not None:
+                        with socket.socket(socket.AF_UNIX,socket.SOCK_STREAM) as sock:
+                            sock.settimeout(2)
+                            sock.connect(str(private_socket))
+                            sock.sendall(b"GET /health HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n")
+                            if b" 200 " in sock.recv(256).split(b"\r\n")[0]:
+                                break
+                    elif path is None:
                         with socket.create_connection(("127.0.0.1", port), 1):
                             break
-                    with urlopen(f"http://127.0.0.1:{port}{path}", timeout=2) as r:
-                        if r.status == 200:
-                            break
+                    else:
+                        with urlopen(f"http://127.0.0.1:{port}{path}", timeout=2) as r:
+                            if r.status == 200:
+                                break
                 except OSError:
                     time.sleep(.5)
             else:
