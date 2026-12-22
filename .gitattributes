@@ -1,0 +1,5 @@
+experiments/**/*.csv -text
+experiments/**/*.json -text
+experiments/**/*.sha256 -text
+experiments/**/*.py text eol=lf
+results/** -text
