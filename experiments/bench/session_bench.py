@@ -186,6 +186,8 @@ def main():
     for k in ("model","out","data"):
         p.add_argument(k,type=Path)
     p.add_argument("--windows",default="AB")
+    p.add_argument("--gib",type=int,choices=(4,8,10,16,24),
+                   help="Capacity sweep only: single A or B GPU window, four paired rounds")
     p.add_argument("--rounds",type=int,default=4)
     p.add_argument("--budget",type=int,choices=(1024,512),default=1024,
                    help="One shared per-step token budget for both policies in this run")
@@ -201,6 +203,9 @@ def main():
     p.add_argument("--ready-timeout",type=int,default=420,choices=(420,900),
                    help="Wait for initial service readiness, outside the measurement window")
     a=p.parse_args()
+    if a.gib is not None and (a.cpu or a.smoke or a.crossover or a.single_active or a.short_concurrent
+                              or a.windows not in ("A","B") or a.rounds!=4 or a.budget!=1024):
+        p.error("--gib requires --windows A or B, GPU, four rounds and a 1024-token step budget")
     if a.ready_timeout!=420 and a.cpu:
         p.error("extended startup time is only used for cold GPU weight loading")
     if a.short_concurrent and a.cpu:
@@ -223,10 +228,17 @@ def main():
     block_bytes=BLOCK*2*2*cfg["num_hidden_layers"]*cfg["num_key_value_heads"]*cfg["head_dim"]
     assert block_bytes==(56 if cfg["num_hidden_layers"]==28 else 72)*MIB
     host_bytes=142*block_bytes if a.cpu else 10*1024*MIB
+    if a.gib is not None:
+        if cfg["num_hidden_layers"]!=36:
+            p.error("--gib requires the 36-layer Qwen3-4B model")
+        host_bytes=a.gib*1024*MIB
     plan=dict(model=a.model.name,cpu=a.cpu,smoke=a.smoke,windows=a.windows,rounds=a.rounds,
               gpu=os.environ.get("CUDA_VISIBLE_DEVICES"),runs=list(runs(a.windows,a.rounds)),
               block_bytes=block_bytes,host_bytes=host_bytes,step_budget=a.budget,
               versions={k:version(k) for k in ("vllm","lmcache","torch","tokenizers")})
+    if a.gib is not None:
+        # Keep B's original order when launched independently on another device.
+        plan["runs"]=[r for r in runs("AB",a.rounds) if r[0]==a.windows]
     if a.crossover:
         plan.update(crossover=a.crossover,runs=assigned)
     if a.single_active:
