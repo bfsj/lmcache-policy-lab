@@ -1,4 +1,4 @@
-"""Run policy tests and offline checks for both generations of experiments."""
+"""Run policy tests and offline checks for the public replay tables."""
 from pathlib import Path
 import subprocess
 import sys
@@ -15,5 +15,8 @@ if __name__ == "__main__":
     run("-m", "unittest", "discover", "-s", ".", "-v")
     run("experiments/test_policy.py")
     run("experiments/verify.py")
+    run("experiments/replication/verify.py")
+    run("experiments/mooncake/test_policy.py")
+    run("experiments/mooncake/verify.py")
     run("summarize_load.py", "results/20261215-load")
     run("audit_deep.py", "results/20261215-replay")
