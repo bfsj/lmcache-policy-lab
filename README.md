@@ -1,10 +1,18 @@
 # LMCache Policy Lab
 
-多轮对话共用一块主机缓存。把长会话的每个 KV 块都写进去，可能挤掉其他会话下一轮还需要的前缀。只写前缀能让首 token 更快吗？开始输出后，会不会反而要等更久？
+基于 [vLLM](https://github.com/vllm-project/vllm) 和 [LMCache](https://github.com/LMCache/LMCache)，研究多轮对话的 KV 缓存如何在主机和 GPU 之间共享。项目按会话分配写入额度，调整长输入与解码同批时的预填充长度，并合并同一前缀的并发回读。另用 C++ 和 CUPTI 对齐两个进程的 GPU 时间线，检查数据传输期间模型能否继续计算。
 
-这里用 **vLLM 0.32.0 和 LMCache 0.5.9 MP** 分两次验证。先改变每条请求能写入多少 KV，再固定写入额度，只改变长输入与解码同批时的分块上限。两次均在单张 RTX 4090 上运行 Qwen3-4B BF16。
+## 实现与对照
 
-[实验设计与复跑](experiments/README.md) · [跨卡复测与容量分析](experiments/replication/README.md) · [Mooncake 读写实验](experiments/mooncake/README.md) · [离线复算](verify.py)
+以下实验使用单张 RTX 4090、Qwen3-4B BF16、vLLM 0.32.0 和 LMCache 0.5.9 MP。分别比较服务延迟、逻辑读写量和 GPU 时间线。
+
+| 问题 | 做法与结果 |
+| --- | --- |
+| [怎样兼顾首 token 和持续输出？](experiments/joint-write/README.md) | 10 GiB 主机缓存下，每组 304 次调用中，出现超过 100 ms 停顿的调用由默认写入的 18 次增至限写后的 27 次。长输入已处理 16K token 且有请求在解码时，把单条上限从 512 暂降到 384，超限调用回落到 8 次。联合方案相对默认写入和单条 512 上限，两组吞吐分别提高 9.87% 和 12.34%。 |
+| [相同前缀需要读几次？](experiments/hot-prefix/README.md) | 按访问热度补写前缀。GPU 缓存重置后，由首个请求回读，同前缀的等待请求复用结果。Mooncake ToolAgent 回放的逻辑读写量从 2,248 块减至 288 块，吞吐没有稳定增加。 |
+| [回读能与计算重叠吗？](experiments/async-read/README.md) | 用 CUPTI 测得一次 16K 前缀回读与计算重叠 29.53 ms。另做六轮配对，LMCache 原生异步相对强制等待使在途请求的最长停顿缩短 96.5 ms。逐块提交没有稳定改善。 |
+
+运行 `python -B verify.py` 即可离线复算。下面的限写、分块和容量实验有各自的负载与基线。[实验设计](experiments/README.md) · [跨卡复测](experiments/replication/README.md) · [Mooncake 读写实验](experiments/mooncake/README.md) · [复算入口](verify.py)
 
 ## 先保住会话的前缀
 
@@ -53,6 +61,6 @@ Qwen3-4B 的一块 512 token KV 占 72 MiB。给 10 GiB 主机缓存留出四分
 python -B verify.py
 ```
 
-脚本运行策略测试、核对逐请求时间戳与逐步调度记录，并复算两组实验。公开格式使用相对时间和输出一致性编码，不附原始对话、模型权重和主机监控日志。
+脚本运行策略测试，复核逐请求时间戳、逐步调度记录、各策略读写块数和 CUPTI 事件交集。联合对照使用相对时间和输出一致性编码，不附原始编程对话或模型权重。
 
 此前的[主机查询、回读与重算对照](LOOKUP.md)独立保留。它们讨论一次命中值不值得读回来，不能与这里的写入策略合并计数。
