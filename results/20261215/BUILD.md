@@ -2,7 +2,7 @@
 
 使用独立的 Python 3.11 虚拟环境，PyTorch 2.13.0+cu130。Python 包版本见 [versions.txt](../../versions.txt)。以下均在 Linux 的测试目录操作，系统 PyTorch、系统 CUDA 和已有 Conda 环境保持不变。
 
-## 两次失败是怎样发现的
+## CUDA 扩展加载与版本兼容问题
 
 1. [最初小样](p2-smoke/) 的 vLLM 能正常返回。LMCache 日志出现 `lmcache.cuda_ops compiled extension not found`，单独导入扩展报缺少符号 `_ZN3c104cuda19CUDAErrorLogCaptureC1Ev`。这一组使用 PyTorch 回退路径，数据只用于排查。
 2. 编译 CUDA 扩展时，环境自动解析的 nvcc 13.5 与 13.0 运行库头文件不匹配。将编译工具放入独立目录，版本固定到 13.0。只重编 cuda_ops 后，原始 C++ 扩展的 PageBufferShapeDesc 无法传入 direct_copy_format_supported。HTTP 仍然成功。首轮对照应有的外部命中却全为 0，[存储日志](p2-host/0-default-mp.log) 明确记录了 TypeError 和写入失败。[校验器](p2-host.log) 随即停止后续测量。这一批不进入汇总。
