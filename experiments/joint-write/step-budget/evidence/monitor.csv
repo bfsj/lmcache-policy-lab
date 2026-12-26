@@ -1,0 +1,7 @@
+tag,idle_s,baseline_n,baseline_max_util,baseline_any_pid,max_interval_s,windows,samples,external_samples,cpu_median
+lm2a,120.158,192,0,0,0.671,32,4384,0,49.2
+lm4a,120.317,192,0,0,0.5931,32,4143,0,49.0
+lm4b,120.388,191,0,0,0.5716,12,1728,0,70.4
+lm2b,120.224,191,0,0,0.864,12,1822,0,71.1
+lmprof1,120.062,192,0,0,0.49,8,1003,0,49.3
+stock1,120.51,192,0,0,0.7645,16,2403,0,71.1

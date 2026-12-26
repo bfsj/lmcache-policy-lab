@@ -1,6 +1,6 @@
 # LMCache Policy Lab
 
-基于 [vLLM](https://github.com/vllm-project/vllm) 和 [LMCache](https://github.com/LMCache/LMCache)，实现多轮对话的 KV 缓存写入与回读策略。项目按会话分配写入额度，调整长输入与解码同批时的预填充长度，并合并同一前缀的并发回读。另用 C++ 和 CUPTI 对齐两个进程的 GPU 时间线，测量主机到 GPU 的数据传输与模型计算的重叠时间。
+基于 [vLLM](https://github.com/vllm-project/vllm) 和 [LMCache](https://github.com/LMCache/LMCache)，实现多轮对话的 KV 缓存写入与回读策略。项目按会话分配写入额度，在长输入与解码同批时限制整步预填充量，并合并同一前缀的并发回读。另用 C++ 和 CUPTI 对齐两个进程的 GPU 时间线，测量主机到 GPU 的数据传输与模型计算的重叠时间。
 
 ## 实现与对照
 
@@ -9,6 +9,7 @@
 | 实验 | 方法与结果 |
 | --- | --- |
 | [写入配额与预填充分块](experiments/joint-write/README.md) | 10 GiB 主机缓存下，每组 304 次调用中，出现超过 100 ms 停顿的调用由默认写入的 18 次增至限写后的 27 次。长输入已处理 16K token 且有请求在解码时，把单条上限从 512 暂降到 384，超限调用回落到 8 次。联合方案相对默认写入和单条 512 上限，两组吞吐分别提高 9.87% 和 12.34%。 |
+| [多条长输入共享预填充预算](experiments/joint-write/step-budget/README.md) | 四并发时，单条分块上限仍可能让一个混合步处理超过 1,000 个输入 token。固定写入配额，把上限改为整步共享，相邻输出停顿超过 100 ms 的调用由 131/304 减至 5/304。两组 TPOT P95 降低 36.26% 和 38.67%，输出吞吐下降 2.40% 和 3.50%。 |
 | [热点前缀补写与并发回读合并](experiments/hot-prefix/README.md) | 按访问热度补写前缀。GPU 缓存重置后，由首个请求回读，同前缀的等待请求复用结果。Mooncake ToolAgent 回放的逻辑读写量从 2,248 块减至 288 块，吞吐没有稳定增加。 |
 | [异步回读与计算重叠](experiments/async-read/README.md) | 用 CUPTI 测得一次 16K 前缀回读与计算重叠 29.53 ms。另做六轮配对，LMCache 原生异步相对强制等待使在途请求的最长停顿缩短 96.5 ms。逐块提交没有稳定改善。 |
 
